@@ -5,7 +5,7 @@ Interested in autonomous driving simulation, industrial communication security, 
 
 Currently working on:
 - CARLA-CAN based autonomous driving hardware simulation
-- Secure IEC 61850 GOOSE communication with PQC and AES-GCM
+- Secure IEC 61850 GOOSE communication with PQC
 
 Tech Stack: `Python` `C` `C++` `Linux` `CARLA` `CAN Bus` `PyTorch` `IEC 61850` `GOOSE`
 
