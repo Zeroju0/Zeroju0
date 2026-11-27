@@ -1,6 +1,6 @@
 # Yeongju Seong
 
-Undergraduate student at Korea Institute of Energy Technology (KENTECH).  
+Graduate student at Korea Institute of Energy Technology (KENTECH).  
 Interested in autonomous driving simulation, industrial communication security, and machine learning.
 
 Currently working on:
